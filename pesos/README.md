@@ -1,0 +1,6 @@
+# Pesos preentrenados
+
+- `politica_puzzle15.h5`: pesos de la política del 15-puzzle, desde Araneda, Greco y Baier, *Exploiting learned policies in focal search* (SoCS, 2021) (sin enlace de descarga público; es copia de `Search_with_learned_heuristics/15puzzle_solver_model.h5`).
+- `pomo_tsp100.pt`: pesos de la política POMO para el TSP de 100 ciudades, desde Pan et al., *Preference Optimization for Combinatorial Optimization Problems* (ICML, 2025) ([github.com/MingjunPan/PO4COPs](https://raw.githubusercontent.com/MingjunPan/PO4COPs/c300a7103e3a507088c04c49446a04bae07dcc79/POMO/TSP/POMO/result/saved_tsp100_po/checkpoint-2000.pt)).
+- `deepcubea_puzzle15.pt`: pesos de la heurística DeepCubeA para el 15-puzzle, desde Agostinelli et al., *Solving the Rubik's cube with deep reinforcement learning and search* (Nature Machine Intelligence, 2019) ([github.com/forestagostinelli/DeepCubeA](https://raw.githubusercontent.com/forestagostinelli/DeepCubeA/5e6654809028fde17dff0099eff756375850a5de/saved_models/puzzle15/current/model_state_dict.pt)).
+- `deepcubea_cubo.pt`: pesos de la heurística DeepCubeA para el cubo de Rubik, desde el mismo paper de Agostinelli et al. (2019) ([github.com/forestagostinelli/DeepCubeA](https://raw.githubusercontent.com/forestagostinelli/DeepCubeA/919489f14ecbbc80dc1bf1539ac0a462ffaca7c5/saved_models/cube3/current/model_state_dict.pt)).
