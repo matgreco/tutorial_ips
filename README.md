@@ -1,5 +1,8 @@
 # Búsqueda guiada por machine learning
 
+- [Video de la presentación](https://www.youtube.com/watch?v=GPp27l8Kd7w&t=18670s) (comienza en 5:11:10)
+- [Diapositivas de la presentación](tutorial_ml_planning_UAI.pdf) (PDF)
+
 Notebooks del tutorial, para abrir en Google Colab:
 
 1. [Focal Search con una política aprendida en el 15-puzzle](https://colab.research.google.com/drive/1QRn1d1DQ0bY8FtedDpH1-NmgEyNCoVR4?usp=sharing)
